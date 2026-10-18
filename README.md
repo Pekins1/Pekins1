@@ -1,16 +1,16 @@
-## Hi there 👋
+ ## Hi, I'm Rahkel Pekins 👋
 
-<!--
-**Pekins1/Pekins1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  Backend developer building software solo, in public.
 
-Here are some ideas to get you started:
+  🔭 **Currently building:** [LibraryManagementSystem](https://github.com/Pekins1/LibraryManagementSystem) — turning a legacy Java CLI app into a **peer-to-peer library platform**. Individuals catalog their own collections, other members discover and borrow public copies, and books can be given away or donated.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  **Stack:** Java 21 · Spring Boot · Spring Data JPA · Maven · JUnit · SQL
+
+  🌱 **Currently learning:** AWS Solutions Architect – Associate (SAA-C03, exam Nov 2026), REST API design, PostgreSQL
+
+  📚 **Building in public:** I post progress twice a week on LinkedIn, X, and Dev.to — what shipped, the design decisions, and what's next.
+
+  👯 **Open to:** Collaborations, code feedback, and connecting with other Java / Spring Boot developers.
+
+  📫 **Reach me:** LinkedIn / X — @RahkelPekins
+
