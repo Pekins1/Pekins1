@@ -1,16 +1,23 @@
- ## Hi, I'm Rahkel Pekins 👋
+# Rahkel Pekins Taku
 
-  Backend developer building software solo, in public.
+Backend developer building reliable systems.
 
-  🔭 **Currently building:** [LibraryManagementSystem](https://github.com/Pekins1/LibraryManagementSystem) — turning a legacy Java CLI app into a **peer-to-peer library platform**. Individuals catalog their own collections, other members discover and borrow public copies, and books can be given away or donated.
+## Tech stack
 
-  **Stack:** Java 21 · Spring Boot · Spring Data JPA · Maven · JUnit · SQL
+- Java 21, Spring Boot, PostgreSQL, Flyway, JPA, JWT
+- Python, SQL
 
-  🌱 **Currently learning:** AWS Solutions Architect – Associate (SAA-C03, exam Nov 2026), REST API design, PostgreSQL
+## Featured projects
 
-  📚 **Building in public:** I post progress twice a week on LinkedIn, X, and Dev.to — what shipped, the design decisions, and what's next.
+- [LibraryManagementSystem](https://github.com/Pekins1/LibraryManagementSystem) — peer-to-peer library platform, 148 tests, JWT auth, public discovery.
+- [pythonScraper](https://github.com/Pekins1/pythonScraper)
 
-  👯 **Open to:** Collaborations, code feedback, and connecting with other Java / Spring Boot developers.
+## Building in public
 
-  📫 **Reach me:** LinkedIn / X — @RahkelPekins
+- Dev.to: https://dev.to/pekins1
+- LinkedIn: https://www.linkedin.com/in/rahkelpekins
 
+## Education
+
+- Bachelor's in Software Engineering (2022)
+- MSc in IT in progress — paused, resuming 2027.
