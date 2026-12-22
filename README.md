@@ -16,6 +16,7 @@ Backend developer building reliable systems.
 
 - Dev.to: https://dev.to/pekins1
 - LinkedIn: https://www.linkedin.com/in/rahkelpekins
+- Bluesky: https://bsky.app/profile/rahkelpekins.bsky.social
 
 ## Education
 
